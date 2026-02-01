@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Proposal 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="night-toggle" onclick="toggleNight()">🌙</button>
+
+<div class="card">
+  <img src="proposal.png" class="main-img" alt="proposal">
+
+  <h1 id="typewriter" class="typewriter"></h1>
+  <p id="countdown" class="typewriter"></p>
+
+  <button class="yes-btn" onclick="yesClicked()">YES 😘</button>
+  <button class="no-btn" onclick="window.location.href='no.html'">NO 🥺</button>
+
+  <img src="happy.gif" id="happyGif" class="gif hidden">
+</div>
+
+<div id="hearts"></div>
+<canvas id="fireworks"></canvas>
+
+<audio id="yesSong" src="yes.mp3" preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
